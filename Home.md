@@ -4,7 +4,7 @@
 
 ### Getting Started
 
-1. Download the latest version of the voucher generation from either the [releases page](https://github.com/chrisrabe/Voucher_Generator/releases) or the [executables page](https://github.com/chrisrabe/Voucher_Generator/tree/master/executables/generator).
+1. Download the latest version of the voucher generator from either the [releases page](https://github.com/chrisrabe/Voucher_Generator/releases) or the [executables page](https://github.com/chrisrabe/Voucher_Generator/tree/master/executables/generator).
 
 2. You can run the software in two ways, double clicking the batch file or running it in command prompt.
     - double click on the batch file

@@ -4,6 +4,8 @@
 
 ### Getting Started
 
+**Note:** Before doing this, please ensure that you have a java runtime environment installed, otherwise it will not work. It is recommended that you [download jre-8](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) or later.
+
 1. Download the latest version of the voucher generator from either the [releases page](https://github.com/chrisrabe/Voucher_Generator/releases) or the [executables page](https://github.com/chrisrabe/Voucher_Generator/tree/master/executables/generator).
 
 2. You can run the software in two ways, double clicking the batch file or running it in command prompt.

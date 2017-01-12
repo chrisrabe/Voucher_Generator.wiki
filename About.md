@@ -6,4 +6,4 @@ This tool can be used to create entry tickets or a gift. Believe it or not, this
 
 ### Future Development
 
-In the future, I wish to add a bunch of features which allows users to have more freedom when generating the codes.
+In the future, I wish to add a bunch of features which allows users to have more freedom when generating the codes for the vouchers.
